@@ -5,7 +5,7 @@ void rotate(vector<int>& arr,int n){
     for(int i=1;i<n;i++){
         arr[i-1]= arr[i];
     }
-    arr[n-1]= temp;
+    arr[n-1]= temp ;
     return;
 }
 int main(){
