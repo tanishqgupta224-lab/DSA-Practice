@@ -3,7 +3,7 @@
 // A subarray is a contiguous non-empty sequence of elements within an array.
 
 // Example 1:
-// Input: nums = [2, 3, 5, -2, 7, -4]
+// Input: nums = [2, 3, 5, -2, 7, -4 ]
 
 // Output: 15
 
