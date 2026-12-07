@@ -1,4 +1,4 @@
-//check the numnber is armstrong or not
+//check the numnber is  armstrong or not
 #include <iostream>
 using namespace std;
 void check(int n){
