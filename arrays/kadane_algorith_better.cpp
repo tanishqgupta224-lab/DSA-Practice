@@ -7,7 +7,7 @@
 
 // Output: 15
 
-// Explanation:
+// Explanation :
 
 // The subarray from index 0 to index 4 has the largest sum = 15
 #include<bits/stdc++.h>
