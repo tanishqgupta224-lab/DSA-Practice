@@ -33,9 +33,9 @@ vector<vector<int>>foursum(vector<int>&nums,int target){
             }
         }
     }
-    vector<vector<int>>ans{st.begin(),st.end()};
+    vector<vector<int>>ans{st.begin(),st.end()} ;
     return ans;
 }
 int main(){
-    return 0;
+    return 0 ;
 }
