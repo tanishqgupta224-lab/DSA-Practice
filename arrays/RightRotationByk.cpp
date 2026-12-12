@@ -3,7 +3,7 @@ using namespace std;
 void rotate(vector<int>& arr,int n,int k){
     k=k%n;
     reverse(arr.begin(),arr.end());
-    reverse(arr.begin(),arr.begin()+k);
+    reverse(arr.begin(),arr.begin()+k) ;
     reverse(arr.begin()+k,arr.end());
     return;
 }
