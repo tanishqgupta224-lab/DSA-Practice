@@ -4,7 +4,7 @@
 using namespace std;
 int main(){
     int k=1;
-    vector<int>arr={1,2,3,4,5,6};
+    vector<int>arr={1,2,3,4,5,6} ;
     int n=arr.size();
     k=k%n;
     reverse(arr.begin(),arr.begin()+k);
