@@ -23,7 +23,7 @@
 #include<bits/stdc++.h>
 using namespace std ;
 vector<int>nextGreaterPermutation(vector<int>&nums){
-    next_permutation(nums.begin(),nums.end());
+    next_permutation(nums.begin(),nums.end()); 
 
 }
 int main(){
