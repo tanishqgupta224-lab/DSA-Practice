@@ -28,7 +28,7 @@ vector<vector<int>>ThreeSum(vector<int>&nums){
                 sort(temp.begin(),temp.end());
                 stt.insert(temp);
             }
-            hashset.insert(nums[j]);
+            hashset.insert(nums[j]) ;
         }
         
     }
