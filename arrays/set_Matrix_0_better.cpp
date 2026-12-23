@@ -11,7 +11,7 @@
 // Element at position (1,1) is 0, so set entire row 1 and column 1 to 0.
 
 #include<bits/stdc++.h>
-using namespace std;
+using namespace std ;
 void setZeroes(vector<vector<int>>&matrix){
     int n=matrix.size();
     int m=matrix[0].size();
