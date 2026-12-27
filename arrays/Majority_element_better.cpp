@@ -39,7 +39,7 @@ int main(){
     for(int i=0;i<n;i++){
         cin>>nums[i];
     }
-    vector<int>ans=MajorityElement(nums);
+    vector<int>ans=MajorityElement(nums) ;
     for(int i=0;i<ans.size();i++){
         cout<<ans[i];
     }
