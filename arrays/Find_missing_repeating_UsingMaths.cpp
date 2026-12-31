@@ -37,5 +37,8 @@ vector<int>FindMissingAndReating(vector<int>&nums){
 
 }
 int main(){
+    int n;
+    cin>>n;
+    vector<int>nums[n];
     return 0;
 }
